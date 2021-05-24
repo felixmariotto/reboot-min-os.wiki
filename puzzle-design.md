@@ -1,7 +1,7 @@
 
-- Always add a concept unique to the game in every puzzle
-- Only short and concise puzzles make for a more entertaining overall experience
-- Make sure that the player always discovers a new concept in a puzzle relatively easy and dedicated to this concept
+**Always add a concept unique to the game in every puzzle.**   
+**Only short and concise puzzles make for a more entertaining overall experience.**   
+**Make sure that the player always discovers a new concept in a puzzle relatively easy and dedicated to this concept.**   
 
 Concepts unique to the game :
 - Chain length
