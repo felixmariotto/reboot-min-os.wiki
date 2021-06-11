@@ -12,6 +12,8 @@ The ship is divided in areas ( biomes ) which are locked away from the player be
 
 Along the way, the player will be able to gather emergency reports of various machinery, which will give clues as to the true reason of the crash : a bug in the central intelligence system. Gathering emergency reports is optional, and gathering them all will lead to an alternative end.
 
+# SPOILER FOLLOWING !!!!!!
+
 Endings :   
 - If not enough emergency reports, the central intelligence is awaken, and fly off the ship to deep space along with the little robot ( sacrificed ). Reassured about the reason of the crash, the orbital ship can land and colonize this new planet.
 - If enough emergency reports are gathered, the robot finds a means to tell the orbital ship about the central intelligence corrupted nature. The orbital ship is reassured, lands, and celebrate the little robot as their hero.
