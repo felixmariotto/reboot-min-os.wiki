@@ -10,7 +10,7 @@ Only the central intelligence system of the crashed ship will be able to give cl
 
 The ship is divided in areas ( biomes ) which are locked away from the player because the doors are unpowered. As soon as the player gather enough emergency batteries to power a new area, the door unlock and the player can find new puzzle rewarding new emergency batteries and new areas to unlock. The central intelligence is in the last accessible area.
 
-Along the way, the player will be able to gather emergency reports of various machinery, which will give clues as to the true reason of the crash : a bug in the central intelligence system. Gathering emergency reports is optional, and gathering them all will lead to an alternative end.
+Along the way, the player will be able to gather emergency reports of various machinery, which will give clues as to the true reason of the crash. Gathering emergency reports is optional, and gathering them all will lead to an alternative end.
 
 <details>
   <summary>STORY SPOILER !!</summary>
