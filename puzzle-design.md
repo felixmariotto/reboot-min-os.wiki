@@ -27,24 +27,24 @@ Basic platforming concept :
 Brainstorming:
 - movable obstacle not on the ground, so that the player can't use their chain to pull it from the ground
 
-## Layout of concepts accross the world :
+## Introduction of new concepts accross the world :
 
-**Meadow :**
+**1 - Meadow :**
 - chain length
 - adding length to chain
 - chain weight
 - movable obstacles
 
-**Canopy :**
+**2 - Canopy :**
 - Climbing the chain
 - Moving anchor point
 - Anchor point for 'Tarzan' leap
 
-**Dark Forest :**
+**3 - Dark Forest :**
 - Switch
 - Double effect switch
 - Door blocking the chain
 
-**Crypt :**
+**4 - Crypt :**
 - Slipping surfaces
 - Deadly surfaces
